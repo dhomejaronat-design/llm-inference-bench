@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "rows": [
+    {
+      "engine": "hf_generate",
+      "batch_size": 1,
+      "requests": 32,
+      "wall_s": 135.70762097800002,
+      "output_throughput_tok_s": 30.182534853101693,
+      "peak_mem_gb": 3.209578496
+    },
+    {
+      "engine": "hf_generate",
+      "batch_size": 8,
+      "requests": 32,
+      "wall_s": 29.382345592999968,
+      "output_throughput_tok_s": 139.4034382665429,
+      "peak_mem_gb": 4.012630016
+    }
+  ]
+}
